@@ -21,8 +21,8 @@ export const profile = {
   email: "Sankar03.dev@gmail.com",
   linkedin: "https://www.linkedin.com/in/sankaranarayanan-tn-738b83244/",
   github: "https://github.com/dev-sankar03",
-  /** Set to "/resume.pdf" once the file is added to /public. */
-  resumeUrl: null as string | null,
+  /** Résumé PDF in /public. Set to null to show "Résumé coming soon". */
+  resumeUrl: "/Sankaranarayanan-TN-Resume.pdf" as string | null,
   /** Cut-out portrait in /public. Set to null to show a monogram instead. */
   photoUrl: "/sankar-portrait.png" as string | null,
   photoAlt: "Sankaranarayanan TN",

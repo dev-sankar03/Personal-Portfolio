@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "motion/react";
-import { ArrowRight, Download, FileClock } from "lucide-react";
+import { ArrowRight, FileClock, FileText } from "lucide-react";
 import { hero, profile } from "@/data/profile";
 import { Button, LinkButton } from "@/components/ui/button";
 import { GridBackdrop } from "@/components/ui/grid-backdrop";
@@ -92,10 +92,11 @@ export function Hero() {
                   href={profile.resumeUrl}
                   variant="secondary"
                   size="lg"
-                  download
+                  external
                 >
-                  <Download aria-hidden strokeWidth={2} className="size-4" />
-                  Download Resume
+                  <FileText aria-hidden strokeWidth={2} className="size-4" />
+                  View Resume
+                  <span className="sr-only">(PDF, opens in a new tab)</span>
                 </LinkButton>
               ) : (
                 <Button
