@@ -55,7 +55,7 @@ Two rules the site depends on:
 
 ## Things to fill in
 
-- `profile.photoUrl` — points at `/sankar-hero.png`, a background-removed
+- `profile.photoUrl` — points at `/sankar-portrait.png`, a background-removed
   portrait standing in front of the hero's colour block. `/sankar.jpg` is the same shot with
   its original background, kept as a fallback. Set `photoUrl` to `null` and the
   hero falls back to a monogram.

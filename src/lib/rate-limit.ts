@@ -50,6 +50,11 @@ export function checkRateLimit(key: string, now = Date.now()): RateLimitResult {
 }
 
 export function clientKeyFrom(headers: Headers): string {
+  // Netlify sets this itself. x-forwarded-for can be supplied by the caller,
+  // so it is only the fallback for other hosts.
+  const netlifyIp = headers.get("x-nf-client-connection-ip");
+  if (netlifyIp) return netlifyIp;
+
   const forwarded = headers.get("x-forwarded-for");
   if (forwarded) return forwarded.split(",")[0].trim();
   return headers.get("x-real-ip") ?? "unknown";

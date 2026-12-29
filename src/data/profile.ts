@@ -24,7 +24,7 @@ export const profile = {
   /** Set to "/resume.pdf" once the file is added to /public. */
   resumeUrl: null as string | null,
   /** Cut-out portrait in /public. Set to null to show a monogram instead. */
-  photoUrl: "/sankar-hero.png" as string | null,
+  photoUrl: "/sankar-portrait.png" as string | null,
   photoAlt: "Sankaranarayanan TN",
   education: {
     degree: "B.E. Electronics and Communication Engineering",
@@ -35,8 +35,6 @@ export const profile = {
 
 export const hero = {
   greeting: `Hi, I'm ${profile.shortName}.`,
-  /** Oversized background lettering behind the portrait. */
-  watermark: ["Full", "Stack"],
   headline: ["Building intelligent applications.", "Engineering seamless digital experiences."],
   supporting:
     "I build scalable web applications and intelligent digital experiences by combining modern frontend technologies, robust backend systems, and AI-powered solutions.",
